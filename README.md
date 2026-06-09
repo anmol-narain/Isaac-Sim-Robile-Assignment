@@ -46,6 +46,6 @@ While we achieved the goal of the assignment, our implementation has a few accep
 
 ---
 
-## 🎉 Conclusion
+## Conclusion
 
 Despite the challenges of missing documentation and coordinate frame quirks, getting a complex 12-DOF robot to smoothly glide past obstacles in a high-fidelity simulator like Isaac Sim was incredibly rewarding. The physics are solid, the omnidirectional movement looks great, and the assignment is complete!
